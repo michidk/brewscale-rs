@@ -19,7 +19,7 @@ tokio = { version = "1", default-features = false, features = ["macros"], option
 uuid = { version = "1", optional = true }
 trouble-host = { version = "0.8", default-features = false, features = ["central", "gatt", "scan"], optional = true }
 bt-hci = { version = "0.10", optional = true }
-embassy-sync = { version = "0.8", optional = true }
+embassy-sync = { version = "0.9", optional = true }
 embassy-futures = { version = "0.1", optional = true }
 
 [target.'cfg(target_os = "linux")'.dependencies]
